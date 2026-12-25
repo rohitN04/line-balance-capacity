@@ -1,0 +1,331 @@
+element,cycle,observed_s,rating,type
+A Kit parts,1,41.63,0.95,Value-add
+A Kit parts,2,43.25,0.95,Value-add
+A Kit parts,3,50.09,0.95,Value-add
+A Kit parts,4,46.23,0.95,Value-add
+A Kit parts,5,38.47,0.95,Value-add
+A Kit parts,6,43.84,0.95,Value-add
+A Kit parts,7,41.73,0.95,Value-add
+A Kit parts,8,44.38,0.95,Value-add
+A Kit parts,9,38.57,0.95,Value-add
+A Kit parts,10,44.72,0.95,Value-add
+A Kit parts,11,44.69,0.95,Value-add
+A Kit parts,12,49.74,0.95,Value-add
+A Kit parts,13,44.98,0.95,Value-add
+A Kit parts,14,45.69,0.95,Value-add
+A Kit parts,15,38.93,0.95,Value-add
+A Kit parts,16,52.51,0.95,Value-add
+A Kit parts,17,37.64,0.95,Value-add
+A Kit parts,18,47.89,0.95,Value-add
+A Kit parts,19,42.72,0.95,Value-add
+A Kit parts,20,40.88,0.95,Value-add
+A Kit parts,21,41.62,0.95,Value-add
+A Kit parts,22,41.57,0.95,Value-add
+A Kit parts,23,45.21,0.95,Value-add
+A Kit parts,24,43.48,0.95,Value-add
+A Kit parts,25,49.37,0.95,Value-add
+A Kit parts,26,37.9,0.95,Value-add
+A Kit parts,27,43.85,0.95,Value-add
+A Kit parts,28,40.84,0.95,Value-add
+A Kit parts,29,46.66,0.95,Value-add
+A Kit parts,30,37.03,0.95,Value-add
+B Mount main board,1,68.84,1.05,Value-add
+B Mount main board,2,61.15,1.05,Value-add
+B Mount main board,3,72.67,1.05,Value-add
+B Mount main board,4,68.69,1.05,Value-add
+B Mount main board,5,72.78,1.05,Value-add
+B Mount main board,6,72.54,1.05,Value-add
+B Mount main board,7,63.34,1.05,Value-add
+B Mount main board,8,64.15,1.05,Value-add
+B Mount main board,9,66.88,1.05,Value-add
+B Mount main board,10,71.48,1.05,Value-add
+B Mount main board,11,71.99,1.05,Value-add
+B Mount main board,12,64.55,1.05,Value-add
+B Mount main board,13,65.01,1.05,Value-add
+B Mount main board,14,64.15,1.05,Value-add
+B Mount main board,15,65.12,1.05,Value-add
+B Mount main board,16,66.71,1.05,Value-add
+B Mount main board,17,67.21,1.05,Value-add
+B Mount main board,18,78.33,1.05,Value-add
+B Mount main board,19,65.47,1.05,Value-add
+B Mount main board,20,66.48,1.05,Value-add
+B Mount main board,21,70.04,1.05,Value-add
+B Mount main board,22,63.46,1.05,Value-add
+B Mount main board,23,66.11,1.05,Value-add
+B Mount main board,24,67.9,1.05,Value-add
+B Mount main board,25,71.61,1.05,Value-add
+B Mount main board,26,61.87,1.05,Value-add
+B Mount main board,27,74.66,1.05,Value-add
+B Mount main board,28,66.18,1.05,Value-add
+B Mount main board,29,68.64,1.05,Value-add
+B Mount main board,30,71.97,1.05,Value-add
+C Hand-solder terminal block,1,102.36,1.1,Value-add
+C Hand-solder terminal block,2,110.34,1.1,Value-add
+C Hand-solder terminal block,3,93.38,1.1,Value-add
+C Hand-solder terminal block,4,90.05,1.1,Value-add
+C Hand-solder terminal block,5,95.93,1.1,Value-add
+C Hand-solder terminal block,6,74.93,1.1,Value-add
+C Hand-solder terminal block,7,113.6,1.1,Value-add
+C Hand-solder terminal block,8,78.1,1.1,Value-add
+C Hand-solder terminal block,9,71.29,1.1,Value-add
+C Hand-solder terminal block,10,133.13,1.1,Value-add
+C Hand-solder terminal block,11,88.09,1.1,Value-add
+C Hand-solder terminal block,12,72.39,1.1,Value-add
+C Hand-solder terminal block,13,128.11,1.1,Value-add
+C Hand-solder terminal block,14,84.94,1.1,Value-add
+C Hand-solder terminal block,15,110.39,1.1,Value-add
+C Hand-solder terminal block,16,77.31,1.1,Value-add
+C Hand-solder terminal block,17,86.25,1.1,Value-add
+C Hand-solder terminal block,18,65.76,1.1,Value-add
+C Hand-solder terminal block,19,63.09,1.1,Value-add
+C Hand-solder terminal block,20,75.2,1.1,Value-add
+C Hand-solder terminal block,21,89.06,1.1,Value-add
+C Hand-solder terminal block,22,105.04,1.1,Value-add
+C Hand-solder terminal block,23,142.73,1.1,Value-add
+C Hand-solder terminal block,24,74.42,1.1,Value-add
+C Hand-solder terminal block,25,109.3,1.1,Value-add
+C Hand-solder terminal block,26,80.66,1.1,Value-add
+C Hand-solder terminal block,27,87.82,1.1,Value-add
+C Hand-solder terminal block,28,68.38,1.1,Value-add
+C Hand-solder terminal block,29,68.41,1.1,Value-add
+C Hand-solder terminal block,30,78.06,1.1,Value-add
+D Install front panel,1,57.8,1.0,Value-add
+D Install front panel,2,54.66,1.0,Value-add
+D Install front panel,3,63.89,1.0,Value-add
+D Install front panel,4,58.53,1.0,Value-add
+D Install front panel,5,58.58,1.0,Value-add
+D Install front panel,6,63.31,1.0,Value-add
+D Install front panel,7,60.26,1.0,Value-add
+D Install front panel,8,57.64,1.0,Value-add
+D Install front panel,9,57.4,1.0,Value-add
+D Install front panel,10,57.26,1.0,Value-add
+D Install front panel,11,63.01,1.0,Value-add
+D Install front panel,12,61.55,1.0,Value-add
+D Install front panel,13,59.53,1.0,Value-add
+D Install front panel,14,61.62,1.0,Value-add
+D Install front panel,15,55.35,1.0,Value-add
+D Install front panel,16,60.22,1.0,Value-add
+D Install front panel,17,51.65,1.0,Value-add
+D Install front panel,18,64.38,1.0,Value-add
+D Install front panel,19,58.23,1.0,Value-add
+D Install front panel,20,58.67,1.0,Value-add
+D Install front panel,21,60.65,1.0,Value-add
+D Install front panel,22,57.77,1.0,Value-add
+D Install front panel,23,56.65,1.0,Value-add
+D Install front panel,24,63.58,1.0,Value-add
+D Install front panel,25,58.35,1.0,Value-add
+D Install front panel,26,53.74,1.0,Value-add
+D Install front panel,27,59.88,1.0,Value-add
+D Install front panel,28,50.45,1.0,Value-add
+D Install front panel,29,65.99,1.0,Value-add
+D Install front panel,30,57.03,1.0,Value-add
+E Conformal coat touch-up,1,37.94,0.95,Value-add
+E Conformal coat touch-up,2,49.42,0.95,Value-add
+E Conformal coat touch-up,3,48.8,0.95,Value-add
+E Conformal coat touch-up,4,38.26,0.95,Value-add
+E Conformal coat touch-up,5,40.66,0.95,Value-add
+E Conformal coat touch-up,6,42.98,0.95,Value-add
+E Conformal coat touch-up,7,46.13,0.95,Value-add
+E Conformal coat touch-up,8,37.14,0.95,Value-add
+E Conformal coat touch-up,9,38.34,0.95,Value-add
+E Conformal coat touch-up,10,43.68,0.95,Value-add
+E Conformal coat touch-up,11,38.97,0.95,Value-add
+E Conformal coat touch-up,12,41.29,0.95,Value-add
+E Conformal coat touch-up,13,40.58,0.95,Value-add
+E Conformal coat touch-up,14,32.94,0.95,Value-add
+E Conformal coat touch-up,15,34.05,0.95,Value-add
+E Conformal coat touch-up,16,27.51,0.95,Value-add
+E Conformal coat touch-up,17,36.57,0.95,Value-add
+E Conformal coat touch-up,18,44.28,0.95,Value-add
+E Conformal coat touch-up,19,33.04,0.95,Value-add
+E Conformal coat touch-up,20,43.73,0.95,Value-add
+E Conformal coat touch-up,21,42.52,0.95,Value-add
+E Conformal coat touch-up,22,37.48,0.95,Value-add
+E Conformal coat touch-up,23,37.69,0.95,Value-add
+E Conformal coat touch-up,24,38.1,0.95,Value-add
+E Conformal coat touch-up,25,34.04,0.95,Value-add
+E Conformal coat touch-up,26,36.48,0.95,Value-add
+E Conformal coat touch-up,27,37.52,0.95,Value-add
+E Conformal coat touch-up,28,40.59,0.95,Value-add
+E Conformal coat touch-up,29,41.48,0.95,Value-add
+E Conformal coat touch-up,30,34.52,0.95,Value-add
+F Fasten cover and label,1,45.51,1.05,Value-add
+F Fasten cover and label,2,48.07,1.05,Value-add
+F Fasten cover and label,3,50.45,1.05,Value-add
+F Fasten cover and label,4,48.7,1.05,Value-add
+F Fasten cover and label,5,48.25,1.05,Value-add
+F Fasten cover and label,6,50.0,1.05,Value-add
+F Fasten cover and label,7,46.44,1.05,Value-add
+F Fasten cover and label,8,46.02,1.05,Value-add
+F Fasten cover and label,9,47.92,1.05,Value-add
+F Fasten cover and label,10,53.2,1.05,Value-add
+F Fasten cover and label,11,48.36,1.05,Value-add
+F Fasten cover and label,12,57.91,1.05,Value-add
+F Fasten cover and label,13,49.75,1.05,Value-add
+F Fasten cover and label,14,37.36,1.05,Value-add
+F Fasten cover and label,15,46.91,1.05,Value-add
+F Fasten cover and label,16,56.68,1.05,Value-add
+F Fasten cover and label,17,48.83,1.05,Value-add
+F Fasten cover and label,18,46.92,1.05,Value-add
+F Fasten cover and label,19,45.12,1.05,Value-add
+F Fasten cover and label,20,54.96,1.05,Value-add
+F Fasten cover and label,21,53.4,1.05,Value-add
+F Fasten cover and label,22,51.84,1.05,Value-add
+F Fasten cover and label,23,50.72,1.05,Value-add
+F Fasten cover and label,24,55.55,1.05,Value-add
+F Fasten cover and label,25,52.54,1.05,Value-add
+F Fasten cover and label,26,43.7,1.05,Value-add
+F Fasten cover and label,27,52.29,1.05,Value-add
+F Fasten cover and label,28,49.55,1.05,Value-add
+F Fasten cover and label,29,48.32,1.05,Value-add
+F Fasten cover and label,30,52.27,1.05,Value-add
+G Functional test,1,111.99,1.05,Value-add
+G Functional test,2,93.77,1.05,Value-add
+G Functional test,3,122.74,1.05,Value-add
+G Functional test,4,118.97,1.05,Value-add
+G Functional test,5,110.98,1.05,Value-add
+G Functional test,6,109.33,1.05,Value-add
+G Functional test,7,113.33,1.05,Value-add
+G Functional test,8,103.51,1.05,Value-add
+G Functional test,9,113.87,1.05,Value-add
+G Functional test,10,110.27,1.05,Value-add
+G Functional test,11,109.46,1.05,Value-add
+G Functional test,12,105.78,1.05,Value-add
+G Functional test,13,107.34,1.05,Value-add
+G Functional test,14,119.46,1.05,Value-add
+G Functional test,15,121.11,1.05,Value-add
+G Functional test,16,115.22,1.05,Value-add
+G Functional test,17,111.49,1.05,Value-add
+G Functional test,18,106.07,1.05,Value-add
+G Functional test,19,116.71,1.05,Value-add
+G Functional test,20,123.13,1.05,Value-add
+G Functional test,21,101.49,1.05,Value-add
+G Functional test,22,119.95,1.05,Value-add
+G Functional test,23,98.19,1.05,Value-add
+G Functional test,24,109.54,1.05,Value-add
+G Functional test,25,114.41,1.05,Value-add
+G Functional test,26,103.02,1.05,Value-add
+G Functional test,27,102.08,1.05,Value-add
+G Functional test,28,113.05,1.05,Value-add
+G Functional test,29,117.83,1.05,Value-add
+G Functional test,30,108.66,1.05,Value-add
+H Inspect and pack,1,48.7,1.0,Value-add
+H Inspect and pack,2,59.63,1.0,Value-add
+H Inspect and pack,3,52.34,1.0,Value-add
+H Inspect and pack,4,52.82,1.0,Value-add
+H Inspect and pack,5,54.44,1.0,Value-add
+H Inspect and pack,6,53.18,1.0,Value-add
+H Inspect and pack,7,60.07,1.0,Value-add
+H Inspect and pack,8,61.82,1.0,Value-add
+H Inspect and pack,9,54.15,1.0,Value-add
+H Inspect and pack,10,51.15,1.0,Value-add
+H Inspect and pack,11,47.19,1.0,Value-add
+H Inspect and pack,12,48.8,1.0,Value-add
+H Inspect and pack,13,51.87,1.0,Value-add
+H Inspect and pack,14,51.42,1.0,Value-add
+H Inspect and pack,15,51.65,1.0,Value-add
+H Inspect and pack,16,51.86,1.0,Value-add
+H Inspect and pack,17,53.93,1.0,Value-add
+H Inspect and pack,18,46.53,1.0,Value-add
+H Inspect and pack,19,47.76,1.0,Value-add
+H Inspect and pack,20,56.69,1.0,Value-add
+H Inspect and pack,21,55.42,1.0,Value-add
+H Inspect and pack,22,49.66,1.0,Value-add
+H Inspect and pack,23,57.48,1.0,Value-add
+H Inspect and pack,24,49.11,1.0,Value-add
+H Inspect and pack,25,50.8,1.0,Value-add
+H Inspect and pack,26,44.8,1.0,Value-add
+H Inspect and pack,27,55.46,1.0,Value-add
+H Inspect and pack,28,51.8,1.0,Value-add
+H Inspect and pack,29,56.46,1.0,Value-add
+H Inspect and pack,30,54.86,1.0,Value-add
+Walk to parts rack (motion),1,21.0,1.0,Waste
+Walk to parts rack (motion),2,21.28,1.0,Waste
+Walk to parts rack (motion),3,26.13,1.0,Waste
+Walk to parts rack (motion),4,19.97,1.0,Waste
+Walk to parts rack (motion),5,20.02,1.0,Waste
+Walk to parts rack (motion),6,20.92,1.0,Waste
+Walk to parts rack (motion),7,24.22,1.0,Waste
+Walk to parts rack (motion),8,24.8,1.0,Waste
+Walk to parts rack (motion),9,30.21,1.0,Waste
+Walk to parts rack (motion),10,20.35,1.0,Waste
+Walk to parts rack (motion),11,26.58,1.0,Waste
+Walk to parts rack (motion),12,18.19,1.0,Waste
+Walk to parts rack (motion),13,23.35,1.0,Waste
+Walk to parts rack (motion),14,21.25,1.0,Waste
+Walk to parts rack (motion),15,29.25,1.0,Waste
+Walk to parts rack (motion),16,23.41,1.0,Waste
+Walk to parts rack (motion),17,19.0,1.0,Waste
+Walk to parts rack (motion),18,23.28,1.0,Waste
+Walk to parts rack (motion),19,22.25,1.0,Waste
+Walk to parts rack (motion),20,19.51,1.0,Waste
+Walk to parts rack (motion),21,19.6,1.0,Waste
+Walk to parts rack (motion),22,17.24,1.0,Waste
+Walk to parts rack (motion),23,35.88,1.0,Waste
+Walk to parts rack (motion),24,21.35,1.0,Waste
+Walk to parts rack (motion),25,25.22,1.0,Waste
+Walk to parts rack (motion),26,16.51,1.0,Waste
+Walk to parts rack (motion),27,16.77,1.0,Waste
+Walk to parts rack (motion),28,20.17,1.0,Waste
+Walk to parts rack (motion),29,20.19,1.0,Waste
+Walk to parts rack (motion),30,24.38,1.0,Waste
+Search for driver bits (motion),1,7.51,1.0,Waste
+Search for driver bits (motion),2,12.69,1.0,Waste
+Search for driver bits (motion),3,17.68,1.0,Waste
+Search for driver bits (motion),4,7.74,1.0,Waste
+Search for driver bits (motion),5,14.39,1.0,Waste
+Search for driver bits (motion),6,7.62,1.0,Waste
+Search for driver bits (motion),7,11.88,1.0,Waste
+Search for driver bits (motion),8,11.95,1.0,Waste
+Search for driver bits (motion),9,19.07,1.0,Waste
+Search for driver bits (motion),10,8.35,1.0,Waste
+Search for driver bits (motion),11,11.19,1.0,Waste
+Search for driver bits (motion),12,15.06,1.0,Waste
+Search for driver bits (motion),13,7.09,1.0,Waste
+Search for driver bits (motion),14,10.53,1.0,Waste
+Search for driver bits (motion),15,7.86,1.0,Waste
+Search for driver bits (motion),16,8.32,1.0,Waste
+Search for driver bits (motion),17,13.32,1.0,Waste
+Search for driver bits (motion),18,13.4,1.0,Waste
+Search for driver bits (motion),19,25.37,1.0,Waste
+Search for driver bits (motion),20,16.87,1.0,Waste
+Search for driver bits (motion),21,16.37,1.0,Waste
+Search for driver bits (motion),22,9.98,1.0,Waste
+Search for driver bits (motion),23,9.53,1.0,Waste
+Search for driver bits (motion),24,11.06,1.0,Waste
+Search for driver bits (motion),25,4.87,1.0,Waste
+Search for driver bits (motion),26,18.53,1.0,Waste
+Search for driver bits (motion),27,8.4,1.0,Waste
+Search for driver bits (motion),28,7.35,1.0,Waste
+Search for driver bits (motion),29,9.02,1.0,Waste
+Search for driver bits (motion),30,14.18,1.0,Waste
+Wait for test fixture (waiting),1,50.24,1.0,Waste
+Wait for test fixture (waiting),2,26.9,1.0,Waste
+Wait for test fixture (waiting),3,36.76,1.0,Waste
+Wait for test fixture (waiting),4,30.39,1.0,Waste
+Wait for test fixture (waiting),5,21.15,1.0,Waste
+Wait for test fixture (waiting),6,33.13,1.0,Waste
+Wait for test fixture (waiting),7,31.35,1.0,Waste
+Wait for test fixture (waiting),8,17.14,1.0,Waste
+Wait for test fixture (waiting),9,47.35,1.0,Waste
+Wait for test fixture (waiting),10,16.91,1.0,Waste
+Wait for test fixture (waiting),11,33.88,1.0,Waste
+Wait for test fixture (waiting),12,20.66,1.0,Waste
+Wait for test fixture (waiting),13,22.61,1.0,Waste
+Wait for test fixture (waiting),14,23.6,1.0,Waste
+Wait for test fixture (waiting),15,40.58,1.0,Waste
+Wait for test fixture (waiting),16,19.07,1.0,Waste
+Wait for test fixture (waiting),17,28.72,1.0,Waste
+Wait for test fixture (waiting),18,56.19,1.0,Waste
+Wait for test fixture (waiting),19,23.63,1.0,Waste
+Wait for test fixture (waiting),20,30.51,1.0,Waste
+Wait for test fixture (waiting),21,39.88,1.0,Waste
+Wait for test fixture (waiting),22,24.66,1.0,Waste
+Wait for test fixture (waiting),23,37.06,1.0,Waste
+Wait for test fixture (waiting),24,23.92,1.0,Waste
+Wait for test fixture (waiting),25,40.39,1.0,Waste
+Wait for test fixture (waiting),26,31.59,1.0,Waste
+Wait for test fixture (waiting),27,21.5,1.0,Waste
+Wait for test fixture (waiting),28,53.07,1.0,Waste
+Wait for test fixture (waiting),29,29.73,1.0,Waste
+Wait for test fixture (waiting),30,27.68,1.0,Waste

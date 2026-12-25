@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Line Balance & Capacity Planner | live demo</title>
+<style>
+  :root { --ink:#1d2433; --muted:#5b6577; --line:#e3e7ee; --bg:#f7f8fa; --ok:#2e7d4f; --bad:#b3261e; --bar:#3b6ea8; --waste:#d98b2b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:20px 24px; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0; color:var(--muted); }
+  main { max-width:1080px; margin:0 auto; padding:20px 24px 40px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:16px; }
+  .controls { display:flex; flex-wrap:wrap; gap:24px; align-items:center; }
+  .controls label { font-weight:600; }
+  input[type=range] { width:260px; vertical-align:middle; }
+  .seg button { border:1px solid var(--line); background:#fff; padding:6px 12px; cursor:pointer; font:inherit; }
+  .seg button:first-child { border-radius:6px 0 0 6px; } .seg button:last-child { border-radius:0 6px 6px 0; }
+  .seg button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+  .kpi { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .kpi .v { font-size:24px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .kpi .l { color:var(--muted); font-size:13px; }
+  .ok { color:var(--ok); } .bad { color:var(--bad); }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:13px; }
+  .note { color:var(--muted); font-size:13px; }
+  .warn { background:#fff4e5; border:1px solid #f3d19e; border-radius:8px; padding:10px 12px; margin-top:10px; }
+  svg text { font:12px system-ui,sans-serif; fill:var(--ink); }
+  a { color:var(--bar); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Line Balance &amp; Capacity Planner</h1>
+  <p>Time study → takt → waste removal → Ranked Positional Weight line balance, for a manual electronics final-assembly cell. <strong>Simulated data.</strong></p>
+</header>
+<main>
+  <div class="card controls">
+    <div><label for="demand">Weekly demand: <span id="dv"></span> units</label><br>
+      <input id="demand" type="range" min="800" max="2400" step="20"></div>
+    <div><label>Line</label><br>
+      <span class="seg"><button id="m-asis">As-is (6 stations)</button><button id="m-rpw">Rebalanced (RPW)</button></span></div>
+    <div><label><input type="checkbox" id="kaizen"> Apply kaizen</label><br>
+      <span class="note">2nd test fixture, point-of-use bins, shadow board</span></div>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="card">
+    <strong>Station load vs. takt</strong>
+    <div id="chart"></div>
+    <div class="note">Blue = value-add standard time; orange = observed waste (waiting, motion). Red line = takt.</div>
+    <div id="warn"></div>
+  </div>
+
+  <div class="card">
+    <strong>Stations</strong>
+    <table id="tbl"></table>
+  </div>
+
+  <div class="card note">
+    Standard time = mean observed × performance rating × (1 + 12% PF&amp;D). Takt = 252,000 available s/week (2 shifts × 5 days × 7 productive h) ÷ demand.
+    Elements whose time-study sample is too small for ±5% at 95% confidence are marked ⚠.
+    Source and tests: <a href="https://github.com/rohitN04/line-balance-capacity">github.com/rohitN04/line-balance-capacity</a>
+  </div>
+</main>
+<script>
+let D, mode = "asis";
+const $ = id => document.getElementById(id);
+const fmt = (x, d=1) => x.toLocaleString(undefined, {minimumFractionDigits:d, maximumFractionDigits:d});
+
+function times(kaizen) {
+  const t = {}; D.elements.forEach(e => t[e.name] = {va:e.standard_s, waste:0});
+  if (!kaizen) D.waste.forEach(w => t[w.host].waste += w.standard_s);
+  return t;
+}
+function rpw(t, takt) {
+  const names = D.elements.map(e => e.name), pred = {};
+  D.elements.forEach(e => pred[e.name] = e.preds);
+  const succ = n => names.filter(m => pred[m].includes(n));
+  const all = n => succ(n).reduce((s,m) => new Set([...s, m, ...all(m)]), new Set());
+  const tot = n => t[n].va + t[n].waste;
+  const w = {}; names.forEach(n => w[n] = tot(n) + [...all(n)].reduce((s,m)=>s+tot(m),0));
+  const order = [...names].sort((a,b) => w[b]-w[a]);
+  const done = new Set(), st = [];
+  while (done.size < names.length) {
+    const cur = []; let load = 0;
+    for (const n of order) {
+      if (done.has(n) || cur.includes(n)) continue;
+      if (!pred[n].every(p => done.has(p) || cur.includes(p))) continue;
+      if (load + tot(n) <= takt) { cur.push(n); load += tot(n); }
+    }
+    if (!cur.length) { const n = order.find(x => !done.has(x) && pred[x].every(p=>done.has(p))); cur.push(n); }
+    cur.forEach(n => done.add(n)); st.push(cur);
+  }
+  return st;
+}
+function render() {
+  const demand = +$("demand").value, kaizen = $("kaizen").checked;
+  $("dv").textContent = demand.toLocaleString();
+  $("m-asis").classList.toggle("on", mode==="asis"); $("m-rpw").classList.toggle("on", mode==="rpw");
+  const takt = D.available_s / demand, t = times(kaizen);
+  const stations = mode === "asis" ? D.as_is : rpw(t, takt);
+  const loads = stations.map(s => ({va:s.reduce((a,n)=>a+t[n].va,0), waste:s.reduce((a,n)=>a+t[n].waste,0)}));
+  const tot = loads.map(l => l.va + l.waste), bn = Math.max(...tot), work = tot.reduce((a,b)=>a+b,0);
+  const vaWork = D.elements.reduce((a,e)=>a+e.standard_s,0);
+  const out = Math.floor(D.available_s / bn), meets = bn <= takt + 1e-9;
+  const k = [
+    ["Takt time", fmt(takt)+" s", ""], ["Operators (stations)", stations.length, ""],
+    ["Bottleneck", fmt(bn)+" s", meets?"ok":"bad"], ["Max weekly output", out.toLocaleString(), out>=demand?"ok":"bad"],
+    ["Balance efficiency", fmt(100*work/(stations.length*bn))+"%", ""],
+    ["Theoretical min stations", Math.ceil(vaWork/takt), ""],
+  ];
+  $("kpis").innerHTML = k.map(([l,v,c]) => `<div class="kpi"><div class="v ${c}">${v}</div><div class="l">${l}</div></div>`).join("");
+
+  // chart
+  const W = 1000, H = 300, pad = {l:48, r:12, t:12, b:34}, ymax = Math.max(bn, takt)*1.15;
+  const bw = (W-pad.l-pad.r)/stations.length, y = v => pad.t + (H-pad.t-pad.b)*(1-v/ymax);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Station loads">`;
+  for (let g=0; g<=ymax; g+=50) s += `<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(g)}" y2="${y(g)}" stroke="#eef0f4"/><text x="${pad.l-6}" y="${y(g)+4}" text-anchor="end">${g}</text>`;
+  loads.forEach((l,i) => {
+    const x = pad.l + i*bw + bw*0.18, w = bw*0.64;
+    s += `<rect x="${x}" y="${y(l.va)}" width="${w}" height="${y(0)-y(l.va)}" fill="var(--bar)"/>`;
+    if (l.waste) s += `<rect x="${x}" y="${y(l.va+l.waste)}" width="${w}" height="${y(0)-y(l.waste)}" fill="var(--waste)"/>`;
+    s += `<text x="${x+w/2}" y="${y(l.va+l.waste)-5}" text-anchor="middle">${fmt(l.va+l.waste)}</text>`;
+    s += `<text x="${x+w/2}" y="${H-12}" text-anchor="middle">S${i+1}</text>`;
+  });
+  s += `<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(takt)}" y2="${y(takt)}" stroke="var(--bad)" stroke-width="2" stroke-dasharray="6 4"/>`;
+  s += `<text x="${W-pad.r}" y="${y(takt)-6}" text-anchor="end" fill="var(--bad)">takt ${fmt(takt)} s</text></svg>`;
+  $("chart").innerHTML = s;
+
+  const longest = D.elements.reduce((a,e)=> e.standard_s>a.standard_s?e:a);
+  let warn = "";
+  if (longest.standard_s > takt) warn = `<div class="warn">⚠ <b>${longest.name.slice(2)}</b> takes ${fmt(longest.standard_s)} s, longer than takt. One line cannot meet this demand; add a parallel station for it.</div>`;
+  else if (!meets) warn = `<div class="warn">⚠ The line misses takt by ${fmt(bn-takt)} s at its bottleneck: short ${(demand-out).toLocaleString()} units/week.</div>`;
+  $("warn").innerHTML = warn;
+
+  $("tbl").innerHTML = "<tr><th>Station</th><th>Work elements</th><th>Load (s)</th><th>Utilization vs. takt</th></tr>" +
+    stations.map((st,i) => `<tr><td>S${i+1}</td><td>${st.map(n => n.slice(2) + (D.n_required[n]>30?" ⚠":"")).join(", ")}</td><td>${fmt(tot[i])}</td><td class="${tot[i]>takt?"bad":""}">${fmt(100*tot[i]/takt)}%</td></tr>`).join("");
+}
+fetch("data.json").then(r => r.json()).then(d => {
+  D = d; $("demand").value = D.demand;
+  $("demand").oninput = render; $("kaizen").onchange = render;
+  $("m-asis").onclick = () => { mode="asis"; render(); };
+  $("m-rpw").onclick = () => { mode="rpw"; $("kaizen").checked = true; render(); };
+  if (location.hash === "#rpw") { mode = "rpw"; $("kaizen").checked = true; }
+  render();
+});
+</script>
+</body>
+</html>

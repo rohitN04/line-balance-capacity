@@ -1,0 +1,113 @@
+{
+ "elements": [
+  {
+   "name": "A Kit parts",
+   "standard_s": 46.32,
+   "preds": []
+  },
+  {
+   "name": "B Mount main board",
+   "standard_s": 79.97,
+   "preds": [
+    "A Kit parts"
+   ]
+  },
+  {
+   "name": "C Hand-solder terminal block",
+   "standard_s": 111.64,
+   "preds": [
+    "B Mount main board"
+   ]
+  },
+  {
+   "name": "D Install front panel",
+   "standard_s": 65.99,
+   "preds": [
+    "B Mount main board"
+   ]
+  },
+  {
+   "name": "E Conformal coat touch-up",
+   "standard_s": 41.73,
+   "preds": [
+    "C Hand-solder terminal block"
+   ]
+  },
+  {
+   "name": "F Fasten cover and label",
+   "standard_s": 58.31,
+   "preds": [
+    "D Install front panel",
+    "E Conformal coat touch-up"
+   ]
+  },
+  {
+   "name": "G Functional test",
+   "standard_s": 130.64,
+   "preds": [
+    "F Fasten cover and label"
+   ]
+  },
+  {
+   "name": "H Inspect and pack",
+   "standard_s": 59.06,
+   "preds": [
+    "G Functional test"
+   ]
+  }
+ ],
+ "waste": [
+  {
+   "name": "Walk to parts rack (motion)",
+   "standard_s": 25.1,
+   "host": "C Hand-solder terminal block"
+  },
+  {
+   "name": "Search for driver bits (motion)",
+   "standard_s": 13.33,
+   "host": "F Fasten cover and label"
+  },
+  {
+   "name": "Wait for test fixture (waiting)",
+   "standard_s": 35.1,
+   "host": "G Functional test"
+  }
+ ],
+ "as_is": [
+  [
+   "A Kit parts",
+   "B Mount main board"
+  ],
+  [
+   "C Hand-solder terminal block"
+  ],
+  [
+   "D Install front panel"
+  ],
+  [
+   "E Conformal coat touch-up",
+   "F Fasten cover and label"
+  ],
+  [
+   "G Functional test"
+  ],
+  [
+   "H Inspect and pack"
+  ]
+ ],
+ "available_s": 252000.0,
+ "demand": 1600,
+ "n_required": {
+  "A Kit parts": 13,
+  "B Mount main board": 6,
+  "C Hand-solder terminal block": 81,
+  "D Install front panel": 6,
+  "E Conformal coat touch-up": 24,
+  "F Fasten cover and label": 12,
+  "G Functional test": 7,
+  "H Inspect and pack": 10,
+  "Search for driver bits (motion)": 228,
+  "Wait for test fixture (waiting)": 176,
+  "Walk to parts rack (motion)": 55
+ }
+}
